@@ -1,4 +1,3 @@
-
 import { newsItems } from '@/Data/DataForHome';
 import { Calendar } from 'lucide-react';
 import { useLocation } from 'react-router';
@@ -11,9 +10,9 @@ export default function LatestNews() {
 
 
     return (
-        <section className="py-16  bg-white">
-            <div className="container mx-auto px-6">
-
+        <section className="py-16 lg:px-18  bg-white">
+            <div className="container mx-auto lg:px-6">
+          
                 {/* Section Heading */}
                 {location.pathname !== "/news" && <>
                     <div className="text-center mb-12">
@@ -25,7 +24,7 @@ export default function LatestNews() {
                 </>} 
 
                 {/* News Grid */}
-                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+                <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
                     {newsItems.map((item) => (
                         <div key={item.id} className="flex flex-col group">
 
